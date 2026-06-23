@@ -226,7 +226,7 @@ const App: React.FC = () => {
         />
       )}
 
-      <main className={`flex-1 transition-all duration-300 ${showSidebar ? 'lg:ml-64' : 'ml-0'}`}>
+      <main className={`flex-1 transition-all duration-300 ${showSidebar ? 'lg:ml-[296px]' : 'ml-0'}`}>
         <header className="sticky top-0 z-30 glass border-b border-white/20 dark:border-white/5 px-8 py-4 m-4 rounded-2xl shadow-lg">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-4">
